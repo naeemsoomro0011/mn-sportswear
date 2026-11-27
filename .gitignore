@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# environment files (secrets) - never push these
+.env
+.env.*
+!.env.example
+
+# logs and OS/editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
